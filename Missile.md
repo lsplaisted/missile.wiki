@@ -18,4 +18,4 @@ The missile can also lose in two different ways.
 
 The bot for the missile is pretty easy to avoid.
 
-The bot points towards the satellite and accelerates if it is within 45 degrees of pointing towards the satellite. The Bot has an ability (thanks to lazy coding) of being able to immediately stop its rotation.
+The bot points towards the satellite and accelerates if it is within 45 degrees of pointing towards the satellite. The Bot has an ability (thanks to lazy coding) of being able to immediately stop its rotation. It has a very basic asteroid avoidance system.
