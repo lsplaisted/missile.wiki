@@ -9,7 +9,3 @@ Missile is a 2-player Tag-like game. The missile has to hit the satellite while 
 # Satellite
 
 [[Satellite]]
-
-# Asteroids
-
-[[Asteroids]]
